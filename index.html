@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Guru Ram Dass Charitable Hospital</title>
+  <meta name="description" content="Guru Ram Dass Charitable Hospital in New Delhi offers affordable, compassionate healthcare including General Medicine, Pediatrics, Gynecology, Orthopedics, Cardiology, ENT & Dental. Book appointments online.">
+  <meta name="keywords" content="Guru Ram Dass Charitable Hospital, New Delhi, charitable hospital, book doctor appointment, affordable healthcare">
+  <meta name="author" content="Guru Ram Dass Charitable Hospital">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{
+      --grd-red:#D32F2F;
+      --grd-blue:#0066cc;
+      --grd-green:#2ecc71;
+    }
+    body{font-family:Inter, Arial, sans-serif;}
+    .topbar{background:var(--grd-blue);color:#fff}
+    .nav-link {color: rgba(255,255,255,0.95) !important;}
+    .hero{
+      background: linear-gradient(90deg, rgba(0,102,204,0.06), rgba(211,47,47,0.03));
+      padding:60px 0;
+    }
+    .btn-grd{background:var(--grd-red); border:0;}
+    .dept-card{border-left:4px solid var(--grd-blue)}
+    .doctor-photo{width:100%;height:220px;object-fit:cover;border-radius:8px}
+    footer{background:var(--grd-blue);color:#fff;padding:30px 0}
+    .logo-small{height:56px; object-fit:contain;}
+    @media (max-width:576px){ .doctor-photo{height:160px} }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<nav class="navbar navbar-expand-lg topbar">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="grdch.png" alt="GRD Logo" class="logo-small me-2">
+      <div class="d-none d-lg-block">
+        <div style="font-weight:700">Guru Ram Dass Charitable Hospital</div>
+        <small style="opacity:.9">Affordable care with compassion</small>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon" style="color:#fff"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#departments">Departments</a></li>
+        <li class="nav-item"><a class="nav-link" href="#doctors">Doctors</a></li>
+        <li class="nav-item"><a class="nav-link" href="appointment.html">Appointment</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-7">
+        <h1 style="color:var(--grd-blue);font-weight:800">Guru Ram Dass Charitable Hospital</h1>
+        <p class="lead">Compassionate, affordable healthcare for all. 24/7 Emergency services, qualified specialists, and community-focused care.</p>
+        <a class="btn btn-grd btn-lg text-white" href="appointment.html">Book Appointment</a>
+        <a class="btn btn-outline-primary btn-lg ms-2" href="#departments">Our Departments</a>
+      </div>
+      <div class="col-md-5 text-center">
+        <img src="grdch.png" alt="logo" style="max-width:220px; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.12));">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-7">
+        <h3 style="color:var(--grd-blue);font-weight:700">About Us</h3>
+        <p>Guru Ram Dass Charitable Hospital is dedicated to providing high-quality medical services to the community, with a focus on affordability and respect. We offer outpatient care, inpatient facilities, diagnostics, outreach health camps, and more.</p>
+        <ul>
+          <li>24/7 Emergency & ambulance support</li>
+          <li>Experienced specialist doctors across departments</li>
+          <li>Charitable healthcare programs for underprivileged patients</li>
+        </ul>
+      </div>
+      <div class="col-md-5">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title" style="color:var(--grd-red)">Emergency Hotline</h5>
+            <p style="font-size:1.2rem"><strong>011 47002244</strong></p>
+            <a href="appointment.html" class="btn btn-grd">Request Appointment</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPARTMENTS -->
+<section id="departments" class="py-5 bg-light">
+  <div class="container">
+    <h3 class="mb-4" style="color:var(--grd-blue)">Departments</h3>
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="p-3 dept-card bg-white shadow-sm">
+          <h5 style="color:var(--grd-red)">General Medicine</h5>
+          <p>OPD, consultations, chronic disease care.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 dept-card bg-white shadow-sm">
+          <h5 style="color:var(--grd-red)">Pediatrics</h5>
+          <p>Child health, immunization, and pediatric care.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 dept-card bg-white shadow-sm">
+          <h5 style="color:var(--grd-red)">Gynecology & Maternity</h5>
+          <p>Ante-natal care, deliveries, women’s health services.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="p-3 dept-card bg-white shadow-sm">
+          <h5 style="color:var(--grd-red)">Orthopedics</h5>
+          <p>Bone, joint and trauma care.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 dept-card bg-white shadow-sm">
+          <h5 style="color:var(--grd-red)">Cardiology</h5>
+          <p>Cardiac clinic, diagnostics and follow-ups.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 dept-card bg-white shadow-sm">
+          <h5 style="color:var(--grd-red)">ENT & Dental</h5>
+          <p>ENT procedures, dental care and minor surgeries.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section id="doctors" class="py-5">
+  <div class="container">
+    <h3 class="mb-4" style="color:var(--grd-blue)">Our Doctors</h3>
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://via.placeholder.com/400x300" class="doctor-photo" alt="Dr">
+          <div class="card-body">
+            <h5 class="card-title">Dr. Anjali Singh</h5>
+            <p class="card-text text-muted">General Physician</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://via.placeholder.com/400x300" class="doctor-photo" alt="Dr">
+          <div class="card-body">
+            <h5 class="card-title">Dr. R. Kaur</h5>
+            <p class="card-text text-muted">Pediatrics</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://via.placeholder.com/400x300" class="doctor-photo" alt="Dr">
+          <div class="card-body">
+            <h5 class="card-title">Dr. S. Sharma</h5>
+            <p class="card-text text-muted">Gynecology</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA / Appointment -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h4 style="color:var(--grd-blue)">Need to see a doctor?</h4>
+    <p>Quickly book an appointment online — our team will reach out to confirm.</p>
+    <a href="appointment.html" class="btn btn-grd btn-lg">Book Appointment</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <h5 style="color:var(--grd-blue)">Contact Us</h5>
+        <p>Gali No.1, Nyadar Enclave,Vikash Nagar, Deepak Vihar, Hastsal, Delhi, India<br>Phone: 011-47002244<br>Email: <a href="mailto:gururamdascharitablehospital8@gmail.com">gururamdascharitablehospital8@gmail.com</a></p>
+      </div>
+      <div class="col-md-6 text-center">
+        <h5 style="color:#0066cc">Find Us</h5>
+		<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.326587358826!2d77.05684687449474!3d28.649938383291854!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d05f79758430f%3A0xd66d5c5a60815b87!2sGuru%20Ram%20Das%20Charitable%20Hospital!5e0!3m2!1sen!2sca!4v1758494382017!5m2!1sen!2sca" width="500" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <!--<img src="grdchmap.png" alt="Hospital Location Map" style="max-width:100%;border-radius:8px;box-shadow:0 4px 8px rgba(0,0,0,0.1)">-->
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Testimonial -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h3 style="color:#0066cc; text-align:center;">What Our Patients Say</h3>
+    <div class="row g-4 mt-3">
+      <div class="col-md-4">
+        <div class="card shadow-sm p-3">
+          <p>"The doctors were very kind and professional. I received excellent care at an affordable cost."</p>
+          <strong>- Amandeep Singh</strong>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm p-3">
+          <p>"Thank you to the hospital staff for their support during my mother’s treatment. Truly compassionate."</p>
+          <strong>- Harpreet Kaur</strong>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm p-3">
+          <p>"Clean facilities, good doctors, and affordable services. Highly recommend GRD Hospital."</p>
+          <strong>- Rajesh Kumar</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="container d-flex align-items-center justify-content-between">
+    <div class="d-flex align-items-center">
+      <img src="grdch.png" alt="logo" style="height:48px; margin-right:12px;">
+      <div>
+        <div style="font-weight:700">Guru Ram Dass Charitable Hospital</div>
+        <small>Serving the community with care</small>
+      </div>
+    </div>
+    <div>
+      <small>© 2025 Guru Ram Dass Charitable Hospital</small>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
